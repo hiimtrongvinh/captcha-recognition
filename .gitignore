@@ -1,0 +1,22 @@
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# Bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dữ liệu lớn (tải từ Kaggle theo hướng dẫn trong README.md)
+Dataset/
+Dataset.zip
+data/
+captcha_images_v2/
+captcha_images_v2.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
